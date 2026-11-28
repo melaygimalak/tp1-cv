@@ -1,89 +1,176 @@
+
 <!DOCTYPE html>
-<html long="fr">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <title>mom CV</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-       <header class="cv__entete">
-    <img src="photoo.jpg" alt="Ma photo de profil">
+    <title>CV - MELAYGI MALAK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
-    <div>
-        <h1>MELAYGI MALAK</h1>
-        <p>Diplômée en génie informatique embarqué</p>
+<body>
 
-        <ul>
-            <li><a href="mailto:melaygimalak0@gmail.com">Email</a></li>
-            <li><a href="tel:0705461668">Téléphone</a></li>
-            <li>Oujda, Maroc</li>
-        </ul>
+    <div class="cv">
+
+        <header class="cv__entete">
+
+            <img class="cv__photo" src="photoo.jpg" alt="Ma photo de profil">
+
+            <div class="cv__identity">
+                <h1>MELAYGI MALAK</h1>
+                <p class="cv__title">
+                    Diplômée en Génie Informatique Embarqué
+                </p>
+
+                <ul class="contact">
+                    <li class="contact__item">
+                        <a href="mailto:melaygimalak0@gmail.com">
+                            Email
+                        </a>
+                    </li>
+
+                    <li class="contact__item">
+                        <a href="tel:0705461668">
+                            Téléphone
+                        </a>
+                    </li>
+
+                    <li class="contact__item">
+                        Oujda, Maroc
+                    </li>
+                </ul>
+            </div>
+
+        </header>
+
+        <main class="cv__layout">
+
+            <aside class="cv__sidebar">
+
+                <section class="sidebar-section">
+                    <h2 class="sidebar-section__title">
+                        Compétences
+                    </h2>
+
+                    <ul class="skills">
+                        <li class="skills__item">HTML et CSS</li>
+                        <li class="skills__item">Python</li>
+                        <li class="skills__item">Java</li>
+                        <li class="skills__item">Arduino</li>
+                        <li class="skills__item">Raspberry Pi</li>
+                    </ul>
+                </section>
+
+                <section class="sidebar-section">
+                    <h2 class="sidebar-section__title">
+                        Langues
+                    </h2>
+
+                    <ul>
+                        <li>Arabe : langue maternelle</li>
+                        <li>Français : B2</li>
+                        <li>Anglais : A2</li>
+                    </ul>
+                </section>
+
+            </aside>
+
+            <div class="cv__content">
+
+                <section class="content-section">
+                    <h2 class="content-section__title">
+                        Profil
+                    </h2>
+
+                    <p>
+                        Diplômée d’un DUT en Génie Informatique Embarqué,
+                        je possède des connaissances en développement
+                        informatique, systèmes embarqués et IoT.
+                        Curieuse et motivée, je souhaite mettre en pratique
+                        mes compétences techniques, développer mes
+                        connaissances et relever de nouveaux défis
+                        dans le domaine de l’informatique.
+                    </p>
+                </section>
+
+                <section class="content-section">
+                    <h2 class="content-section__title">
+                        Formation
+                    </h2>
+
+                    <article class="cv-item">
+                        <h3>Bachelor en Développement des Médias Numériques</h3>
+                        <p class="cv-item__subtitle">
+                            École Supérieure de Technologie d'Oujda
+                        </p>
+                        <time datetime="2026-11">
+                            2026 - En cours
+                        </time>
+                    </article>
+
+                    <article class="cv-item">
+                        <h3>DUT Génie Informatique Embarqué</h3>
+                        <p class="cv-item__subtitle">
+                            École Supérieure de Technologie d'Oujda
+                        </p>
+                        <time datetime="2024">
+                            2024 - 2026
+                        </time>
+                    </article>
+
+                    <article class="cv-item">
+                        <h3>Baccalauréat Sciences Physiques</h3>
+                        <p class="cv-item__subtitle">
+                            Lycée El Moutanabbi, Oujda
+                        </p>
+                        <time datetime="2021">
+                            2021 - 2024
+                        </time>
+                    </article>
+                </section>
+
+                <section class="content-section">
+                    <h2 class="content-section__title">
+                        Expériences professionnelles
+                    </h2>
+
+                    <article class="cv-item">
+                        <h3>Stage d'initiation</h3>
+                        <p class="cv-item__subtitle">
+                            Office National de l'Électricité et de l'Eau Potable (ONEE)
+                        </p>
+                        <time datetime="2025">
+                            2025
+                        </time>
+                    </article>
+
+                    <article class="cv-item">
+                        <h3>Stage de fin d'études</h3>
+                        <p class="cv-item__subtitle">
+                            CHU Mohammed VI - Service informatique
+                        </p>
+                        <time datetime="2026">
+                            2026
+                        </time>
+                    </article>
+                </section>
+
+            </div>
+
+        </main>
+
+        <footer class="cv__footer">
+            <a href="https://github.com/melaygimalak">
+                GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/melaygi-malak-5b34b7343/">
+                LinkedIn
+            </a>
+        </footer>
+
     </div>
-</header>
-        <main class="cv__contenu">
-<section class="profil">
-        <h2>Profil</h2>
-        <p>
-            Diplômée d’un DUT en Génie Informatique Embarqué, je possède des connaissances en développement informatique, systèmes embarqués et IoT. Curieuse et motivée, je souhaite mettre en pratique mes compétences techniques, développer mes connaissances et relever de nouveaux défis dans le domaine de l’informatique.
-        </p>
-    </section>
 
-    <section class="Formation">
-        <h2>Formation</h2>
-
-        <article>
-            <h3>DUT Génie Informatique Embarqué</h3>
-            <p>EST Oujda</p>
-            <time datetime="2024-10">2024 - 2026</time>
-        </article>
-        <article>
-            <h3>Bac science PC</h3>
-            <p>Lycée El moutanabie Oujda</p>
-            <time datetime="2021-10">2021 - 2024</time>
-        </article>
-    </section>
-<section class="Experiences">
-    <h2>Expériences professionnelles</h2>
-
-    <article>
-        <h3>Stage d'initiation</h3>
-        <p>ONEE</p>
-        <time datetime="2025-07">2025</time>
-    </article>
-
-    <article>
-        <h3>Stage de fin d'études</h3>
-        <p>CHU Mohammed VI</p>
-        <time datetime="2026-04">2026</time>
-    </article>
-</section>
-    <section class="Competences">
-        <h2>Compétences</h2>
-        <ul>
-            <li>HTML et CSS</li>
-            <li>Python</li>
-            <li>Java</li>
-            <li>Arduino et Raspberry Pi</li>
-        </ul>
-    </section>
-
-    <section class="Langues">
-        <h2>Langues</h2>
-        <ul>
-            <li>Arabe:langue maternelle</li>
-            <li>Français:B2</li>
-            <li>Anglais:A2</li>
-        </ul>
-    </section>
-
-</main>
-<footer>
-    <a href="https://github.com/melaygimalak">GitHub</a>
-    <a href="https://www.linkedin.com/in/melaygi-malak-5b34b7343/">LinkedIn</a>
-</footer>
-
-    </body>
-    
+</body>
 </html>
